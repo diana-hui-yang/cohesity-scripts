@@ -11,7 +11,7 @@ Warning: this code is provided on a best effort basis and is not in any way offi
 - chmod 750 backup-db2-coh-nfs.bash
 - chmod 750 aix-backup-db2-coh-nfs.ksh
 
-## Export script Description
+## Script Description
 The scripts in this folder can utilize mutiple mount points to backup DB2 databases to NFS mounts. It has the following assumption
 - The last charactor of the mount should be a numerical digit. 
 - The last charactor of the first mount should be 1
