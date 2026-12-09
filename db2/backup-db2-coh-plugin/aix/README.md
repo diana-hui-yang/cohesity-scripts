@@ -1,6 +1,6 @@
 ## Download the script
 
-- /opt/freeware/bin/curl -O https://raw.githubusercontent.com/diana-hui-yang/cohesity-scripts/master/db2/backup-db2-coh/aix/aix-backup-db2-coh.ksh
+- /opt/freeware/bin/curl -O [https://raw.githubusercontent.com/diana-hui-yang/cohesity-scripts/master/db2/backup-db2-coh/aix/aix-backup-db2-coh.ksh](https://raw.githubusercontent.com/diana-hui-yang/cohesity-scripts/master/db2/backup-db2-coh-plugin/aix/aix-backup-db2-coh.ksh)
 - chmod 750 aix-backup-db2-coh.ksh
 
 ## Backup scripts Description
